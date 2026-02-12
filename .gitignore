@@ -1,0 +1,19 @@
+# Dependencies
+venv/
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# Intermediate data
+llm_progress.json
+query_progress.json
+retest_results.json
+downloads/
+
+# Scripts (not needed for repo)
+*.py
+
+# Analysis report (detailed, kept local)
+analysis_report.md
